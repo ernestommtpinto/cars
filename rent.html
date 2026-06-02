@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent a Car - Pintos RENT-A-CAR</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Pintos RENT-A-CAR logo"></a>
+    <button class="hamburger" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="ourcars.html">Our Cars</a></li>
+      <li><a href="rent.html">Rent a Car</a></li>
+      <li><a href="login.html">Login/Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <section class="rent-form">
+    <form id="rentalForm">
+      <div class="form-group">
+        <label for="pickupLocation">Pick-Up Location</label>
+        <select id="pickupLocation" name="pickupLocation" required>
+          <option value="Aveiro">Aveiro</option>
+          <option value="Beja">Beja</option>
+          <option value="Braga">Braga</option>
+          <option value="Braganca">Braganca</option>
+          <option value="Castelo Branco">Castelo Branco</option>
+          <option value="Coimbra">Coimbra</option>
+          <option value="Evora">Evora</option>
+          <option value="Faro">Faro</option>
+          <option value="Guarda">Guarda</option>
+          <option value="Leiria">Leiria</option>
+          <option value="Lisbon">Lisbon</option>
+          <option value="Portalegre">Portalegre</option>
+          <option value="Porto">Porto</option>
+          <option value="Santarem">Santarem</option>
+          <option value="Setubal">Setubal</option>
+          <option value="Viana do Castelo">Viana do Castelo</option>
+          <option value="Vila Real">Vila Real</option>
+          <option value="Viseu">Viseu</option>
+          <option value="Azores">Azores</option>
+          <option value="Madeira">Madeira</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="dropoffLocation">Drop-Off Location</label>
+        <select id="dropoffLocation" name="dropoffLocation" required>
+          <option value="Aveiro">Aveiro</option>
+          <option value="Beja">Beja</option>
+          <option value="Braga">Braga</option>
+          <option value="Braganca">Braganca</option>
+          <option value="Castelo Branco">Castelo Branco</option>
+          <option value="Coimbra">Coimbra</option>
+          <option value="Evora">Evora</option>
+          <option value="Faro">Faro</option>
+          <option value="Guarda">Guarda</option>
+          <option value="Leiria">Leiria</option>
+          <option value="Lisbon">Lisbon</option>
+          <option value="Portalegre">Portalegre</option>
+          <option value="Porto">Porto</option>
+          <option value="Santarem">Santarem</option>
+          <option value="Setubal">Setubal</option>
+          <option value="Viana do Castelo">Viana do Castelo</option>
+          <option value="Vila Real">Vila Real</option>
+          <option value="Viseu">Viseu</option>
+          <option value="Azores">Azores</option>
+          <option value="Madeira">Madeira</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="startDate">Start Date</label>
+        <input type="date" id="startDate" name="startDate" required>
+      </div>
+      <div class="form-group">
+        <label for="endDate">End Date</label>
+        <input type="date" id="endDate" name="endDate" required>
+      </div>
+      <div class="form-group">
+        <label for="pickupTime">Pick-Up Time</label>
+        <input type="time" id="pickupTime" name="pickupTime" required>
+      </div>
+      <div class="form-group">
+        <label for="carType">Choose your car</label>
+        <select id="carType" name="carType" required>
+          <option value="Lamborghini">Lamborghini - €400/day</option>
+          <option value="Ferrari">Ferrari - €350/day</option>
+          <option value="Alfa Romeo">Alfa Romeo - €100/day</option>
+          <option value="BMW">BMW - €150/day</option>
+          <option value="Golf">Golf - €80/day</option>
+          <option value="Mustang">Mustang - €200/day</option>
+          <option value="Peugeot">Peugeot - €70/day</option>
+          <option value="Ibiza">Ibiza - €60/day</option>
+          <option value="Audi">Audi - €120/day</option>
+          <option value="Bugatti">Bugatti - €500/day</option>
+        </select>
+      </div>
+      <div class="form-group"><button type="button" id="calculatePrice">Calculate Price</button></div>
+      <div class="price-display" id="priceDisplay"></div>
+      <div class="form-group"><button type="submit">Rent Now</button></div>
+    </form>
+    <div id="confirmationMessage" class="confirmation-message"></div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
